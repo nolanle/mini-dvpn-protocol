@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "dvpn-core",
+    "dvpn-node"
+    #"dvpn-benchmark",
+    #"dvpn-client",
+    #"dvpn-ffi",
+    #"dvpn-utils"
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+authors = ["Nolan Le <nolanle898@gmail.com>"]
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+quinn = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1.0"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
